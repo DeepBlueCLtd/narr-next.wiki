@@ -3,6 +3,7 @@
 Our database is an array of structured diary entries.  Each diary entry shares these fields:
 ````
 {
+    id: GUID,
     created: Date,
     type: String,
     privacy: String (enum)
